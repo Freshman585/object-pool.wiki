@@ -1,4 +1,4 @@
-最近的Android项目里面需要频繁的添加/删除元素，导致了对象的频繁创建且难以管理，所以抽空实现了对象池技术，使用起来很简单。
+    最近的Android项目里面需要频繁的添加/删除元素，导致了对象的频繁创建且难以管理，所以抽空实现了对象池技术，使用起来很简单。
 
     一共就三个类，CacheObject,CacheObjectContainer,CacheObjectManager。
 
